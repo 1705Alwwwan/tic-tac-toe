@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="script.js" defer></script>
+</head>
+<body class="bg-gray-900 text-gray-200">
+
+    <div class="container">
+        <h1>Tic-Tac-Toe</h1>
+        <div id="status">Pilih peran Anda untuk memulai</div>
+        <div id="role-selection" class="button-container">
+            <div class="role-buttons-container">
+                <button id="choose-x" class="role-button">Main sebagai X</button>
+                <button id="choose-o" class="role-button">Main sebagai O</button>
+            </div>
+        </div>
+        <div id="game-board-container" class="hidden">
+            <div class="board">
+                <div class="cell" data-index="0"></div>
+                <div class="cell" data-index="1"></div>
+                <div class="cell" data-index="2"></div>
+                <div class="cell" data-index="3"></div>
+                <div class="cell" data-index="4"></div>
+                <div class="cell" data-index="5"></div>
+                <div class="cell" data-index="6"></div>
+                <div class="cell" data-index="7"></div>
+                <div class="cell" data-index="8"></div>
+            </div>
+            <div class="button-container">
+                <button id="reset-button">Mulai Ulang</button>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
